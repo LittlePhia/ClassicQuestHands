@@ -1,0 +1,6 @@
+id=classic_quest_hands
+name=Classic Quest Hands
+version=v1.0.0
+versionCode=100
+author=Little_Phia
+description=Restores legacy ghost hands and hides first-person avatar arms on rooted Quest 1 v50. Reboot after install or removal.
